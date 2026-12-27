@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <radialGradient id="skyGlow" cx="68%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#2b1620" stop-opacity="0.92"/>
+      <stop offset="48%" stop-color="#141925" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff7b72" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#e5534b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moonDisc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9b8f"/>
+      <stop offset="55%" stop-color="#e5534b"/>
+      <stop offset="100%" stop-color="#9e2a2b"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161b26"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="reflGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff7b72" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#e5534b" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeEdgeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeEdgeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="fadeEdgeB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#8b949e" fill-opacity="0.12"/>
+    </pattern>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="340" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .drift1 { animation: d1 9s ease-in-out infinite; }
+    .drift2 { animation: d2 11s ease-in-out infinite; }
+    .drift3 { animation: d1 13s ease-in-out infinite reverse; }
+    .drift4 { animation: d3 8.5s ease-in-out infinite; }
+    .twinkle1 { animation: tw 3.8s ease-in-out infinite; }
+    .twinkle2 { animation: tw 5.2s ease-in-out infinite 1.2s; }
+    .orbit { animation: orb 28s linear infinite; transform-origin: 830px 146px; }
+    .ripple { animation: rip 5.5s ease-in-out infinite; }
+    @keyframes d1 {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      50% { transform: translate(-22px, 14px) rotate(18deg); }
+    }
+    @keyframes d2 {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      50% { transform: translate(-30px, 20px) rotate(-22deg); }
+    }
+    @keyframes d3 {
+      0%, 100% { transform: translate(0, 0) rotate(10deg); }
+      50% { transform: translate(-18px, 10px) rotate(-14deg); }
+    }
+    @keyframes tw { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes orb { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes rip { 0%, 100% { opacity: 0.45; transform: scaleX(1); } 50% { opacity: 0.9; transform: scaleX(1.06); } }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Sky & halftone overlay -->
+    <rect width="1200" height="340" fill="url(#skyGlow)"/>
+    <rect width="1200" height="252" fill="url(#dots)"/>
+
+    <!-- Fine editorial drafting lines -->
+    <line x1="42" y1="32" x2="1158" y2="32" stroke="#30363d" stroke-width="0.8" stroke-opacity="0.7"/>
+    <line x1="42" y1="308" x2="1158" y2="308" stroke="#30363d" stroke-width="0.8" stroke-opacity="0.5"/>
+    <line x1="76" y1="0" x2="76" y2="340" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.4"/>
+    <line x1="690" y1="0" x2="690" y2="254" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" stroke-dasharray="4 6"/>
+
+    <!-- Stars -->
+    <g fill="#f0f6fc">
+      <circle class="twinkle1" cx="195" cy="72" r="1.4"/>
+      <circle class="twinkle2" cx="312" cy="54" r="1.1"/>
+      <circle class="twinkle1" cx="448" cy="88" r="1.6"/>
+      <circle class="twinkle2" cx="556" cy="48" r="1.2"/>
+      <circle class="twinkle1" cx="634" cy="112" r="1.0"/>
+      <circle class="twinkle2" cx="980" cy="68" r="1.3"/>
+      <circle class="twinkle1" cx="1062" cy="96" r="1.5"/>
+      <circle class="twinkle2" cx="1116" cy="56" r="1.0"/>
+      <circle class="twinkle1" cx="510" cy="148" r="0.9"/>
+    </g>
+    <!-- 4-point anime sparkle stars -->
+    <path class="twinkle1" d="M482 114 L484 121 L491 123 L484 125 L482 132 L480 125 L473 123 L480 121 Z" fill="#ff7b72" fill-opacity="0.8"/>
+    <path class="twinkle2" d="M1016 168 L1018 174 L1024 176 L1018 178 L1016 184 L1014 178 L1008 176 L1014 174 Z" fill="#79c0ff" fill-opacity="0.75"/>
+    <path class="twinkle1" d="M582 80 L583.5 84.5 L588 86 L583.5 87.5 L582 92 L580.5 87.5 L576 86 L580.5 84.5 Z" fill="#f0f6fc" fill-opacity="0.75"/>
+
+    <!-- Crimson moon halo + geometric orbit rings -->
+    <circle cx="830" cy="146" r="195" fill="url(#moonGlow)"/>
+    <circle cx="830" cy="146" r="126" stroke="#f0f6fc" stroke-opacity="0.12" stroke-width="0.9"/>
+    <g class="orbit">
+      <circle cx="830" cy="146" r="144" stroke="#ff7b72" stroke-opacity="0.28" stroke-width="0.9" stroke-dasharray="14 10 3 10"/>
+      <circle cx="974" cy="146" r="2.8" fill="#ff7b72"/>
+      <circle cx="686" cy="146" r="2.1" fill="#79c0ff"/>
+    </g>
+
+    <!-- Main crimson anime moon disc -->
+    <circle cx="830" cy="146" r="88" fill="url(#moonDisc)"/>
+    <!-- Crisp geometric eclipse crescent cutout -->
+    <circle cx="854" cy="126" r="78" fill="#17141f" fill-opacity="0.22"/>
+    <line x1="712" y1="146" x2="948" y2="146" stroke="#f0f6fc" stroke-opacity="0.16" stroke-width="0.7"/>
+
+    <!-- Stylized clouds slicing across the moon -->
+    <path d="M620 172 H920 C932 172 938 164 934 158 C928 152 910 156 894 152 C878 148 860 154 840 152 C816 150 788 162 760 162 C725 162 700 154 672 158 C646 162 630 168 620 172 Z" fill="#141822" fill-opacity="0.82"/>
+    <path d="M880 112 H1038 C1044 112 1044 105 1036 103 C1022 99 998 104 978 100 C954 95 928 102 908 103 C892 104 880 107 880 112 Z" fill="#1b1c29" fill-opacity="0.7"/>
+
+    <!-- Distant layered mountains -->
+    <path d="M0 254 L128 214 L236 238 L374 188 L508 232 L646 202 L754 228 L874 196 L1018 228 L1138 192 L1200 218 L1200 256 L0 256 Z" fill="#161b26" fill-opacity="0.9"/>
+    <path d="M0 256 L176 234 L318 248 L466 218 L612 246 L792 224 L946 248 L1088 216 L1200 242 L1200 256 L0 256 Z" fill="#0f131b"/>
+
+    <!-- Water surface + crimson moon reflection -->
+    <rect x="0" y="254" width="1200" height="86" fill="url(#waterGrad)"/>
+    <line x1="0" y1="254" x2="1200" y2="254" stroke="#30363d" stroke-width="0.9"/>
+    <g class="ripple" style="transform-origin: 830px 280px;">
+      <rect x="768" y="258" width="124" height="4" rx="2" fill="url(#reflGrad)"/>
+      <rect x="782" y="268" width="96" height="3.5" rx="1.7" fill="url(#reflGrad)" fill-opacity="0.85"/>
+      <rect x="758" y="278" width="144" height="3" rx="1.5" fill="url(#reflGrad)" fill-opacity="0.65"/>
+      <rect x="794" y="289" width="72" height="2.6" rx="1.3" fill="url(#reflGrad)" fill-opacity="0.5"/>
+      <rect x="808" y="300" width="44" height="2" rx="1" fill="url(#reflGrad)" fill-opacity="0.38"/>
+    </g>
+
+    <!-- Minimalist Torii gate silhouette standing at the water edge -->
+    <g transform="translate(830, 254)" fill="#090c10">
+      <!-- Base stones -->
+      <rect x="-46" y="-8" width="14" height="8" rx="1"/>
+      <rect x="32" y="-8" width="14" height="8" rx="1"/>
+      <!-- Pillars -->
+      <rect x="-42" y="-76" width="7" height="76"/>
+      <rect x="35" y="-76" width="7" height="76"/>
+      <!-- Lower tie beam (nuki) -->
+      <rect x="-56" y="-60" width="112" height="6" rx="1"/>
+      <!-- Center tablet (gakuzuka) -->
+      <rect x="-4" y="-78" width="8" height="22"/>
+      <!-- Curved top beam (kasagi) -->
+      <path d="M-74 -84 Q0 -70 74 -84 L71 -75 Q0 -62 -71 -75 Z"/>
+      <path d="M-76 -87 Q0 -72 76 -87 L74 -82 Q0 -68 -74 -82 Z" fill="#e5534b" fill-opacity="0.72"/>
+      <!-- Subtle reflection in water -->
+      <g opacity="0.26">
+        <rect x="-42" y="2" width="7" height="38"/>
+        <rect x="35" y="2" width="7" height="38"/>
+        <rect x="-54" y="24" width="108" height="4"/>
+      </g>
+    </g>
+
+    <!-- Graceful ink-branch sweeping from top-right with anime blossoms -->
+    <g stroke-linecap="round">
+      <path d="M1210 22 C1132 36 1068 62 1012 96 C968 122 932 134 892 128" stroke="#0b0e14" stroke-width="6.5" fill="none"/>
+      <path d="M1074 62 C1042 52 1012 42 982 32" stroke="#0b0e14" stroke-width="3.2" fill="none"/>
+      <path d="M1028 88 C1006 112 986 128 960 142" stroke="#0b0e14" stroke-width="2.5" fill="none"/>
+      <path d="M1142 38 C1108 62 1090 78 1066 96" stroke="#0b0e14" stroke-width="2.8" fill="none"/>
+    </g>
+    <!-- Crisp rim highlight on branch -->
+    <path d="M1210 21 C1132 35 1068 61 1012 95 C968 121 932 133 892 127" stroke="#ff7b72" stroke-opacity="0.35" stroke-width="1.2" fill="none"/>
+
+    <!-- Minimalist blossoms on branch -->
+    <g transform="translate(982, 32)">
+      <circle cx="-5" cy="0" r="5" fill="#f0f6fc" fill-opacity="0.9"/>
+      <circle cx="5" cy="0" r="5" fill="#ffd8d3" fill-opacity="0.92"/>
+      <circle cx="0" cy="-5" r="5" fill="#ff9e98" fill-opacity="0.88"/>
+      <circle cx="0" cy="4" r="5" fill="#f0f6fc" fill-opacity="0.85"/>
+      <circle cx="0" cy="0" r="2" fill="#e5534b"/>
+    </g>
+    <g transform="translate(1032, 82) scale(1.15)">
+      <circle cx="-5" cy="0" r="5" fill="#ffd8d3" fill-opacity="0.92"/>
+      <circle cx="5" cy="0" r="5" fill="#f0f6fc" fill-opacity="0.9"/>
+      <circle cx="0" cy="-5" r="5" fill="#e5534b" fill-opacity="0.86"/>
+      <circle cx="0" cy="4" r="5" fill="#ff9e98" fill-opacity="0.9"/>
+      <circle cx="0" cy="0" r="2" fill="#f0f6fc"/>
+    </g>
+    <g transform="translate(1098, 48) scale(0.95)">
+      <circle cx="-5" cy="0" r="5" fill="#f0f6fc" fill-opacity="0.9"/>
+      <circle cx="5" cy="0" r="5" fill="#ff9e98" fill-opacity="0.9"/>
+      <circle cx="0" cy="-5" r="5" fill="#ffd8d3" fill-opacity="0.92"/>
+      <circle cx="0" cy="4" r="5" fill="#f0f6fc" fill-opacity="0.88"/>
+      <circle cx="0" cy="0" r="2" fill="#e5534b"/>
+    </g>
+    <g transform="translate(956, 142) scale(0.8)">
+      <circle cx="-5" cy="0" r="5" fill="#ff9e98" fill-opacity="0.9"/>
+      <circle cx="5" cy="0" r="5" fill="#f0f6fc" fill-opacity="0.9"/>
+      <circle cx="0" cy="-5" r="5" fill="#ffd8d3" fill-opacity="0.92"/>
+      <circle cx="0" cy="4" r="5" fill="#e5534b" fill-opacity="0.82"/>
+      <circle cx="0" cy="0" r="1.8" fill="#f0f6fc"/>
+    </g>
+    <g transform="translate(894, 128) scale(0.75)">
+      <circle cx="-5" cy="0" r="5" fill="#ffd8d3" fill-opacity="0.9"/>
+      <circle cx="5" cy="0" r="5" fill="#ff9e98" fill-opacity="0.9"/>
+      <circle cx="0" cy="-5" r="5" fill="#f0f6fc" fill-opacity="0.88"/>
+      <circle cx="0" cy="4" r="5" fill="#ffd8d3" fill-opacity="0.85"/>
+      <circle cx="0" cy="0" r="1.8" fill="#e5534b"/>
+    </g>
+
+    <!-- Drifting petals (outer <g> positions, inner <g> animates so CSS transform never resets position) -->
+    <g transform="translate(718, 112)">
+      <g class="drift1"><path d="M0 0 C6 -8 15 -5 14 3 C12 10 4 12 -1 8 C-3 5 -2 2 0 0 Z" fill="#ff9e98" fill-opacity="0.88"/></g>
+    </g>
+    <g transform="translate(634, 188)">
+      <g class="drift2"><path d="M0 0 C5 -7 12 -5 12 2 C11 8 4 10 -1 7 C-2 4 -2 2 0 0 Z" fill="#f0f6fc" fill-opacity="0.65"/></g>
+    </g>
+    <g transform="translate(946, 204)">
+      <g class="drift3"><path d="M0 0 C5 -6 11 -4 10 2 C9 7 3 9 0 6 C-2 4 -2 1 0 0 Z" fill="#e5534b" fill-opacity="0.82"/></g>
+    </g>
+    <g transform="translate(534, 152)">
+      <g class="drift4"><path d="M0 0 C4 -6 10 -4 9 2 C8 6 3 8 -1 5 C-2 3 -2 1 0 0 Z" fill="#ffd8d3" fill-opacity="0.68"/></g>
+    </g>
+    <g transform="translate(1068, 178)">
+      <g class="drift2"><path d="M0 0 C4 -5 9 -3 9 2 C8 6 2 8 -1 5 Z" fill="#ff7b72" fill-opacity="0.75"/></g>
+    </g>
+
+    <!-- Soft editorial typography on clean left negative space -->
+    <g transform="translate(106, 98)">
+      <text x="0" y="0" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="4">SCENE 01 — DIGITAL GARDEN</text>
+      <text x="0" y="64" fill="#f0f6fc" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="3">pxqczxxx</text>
+      <rect x="2" y="84" width="64" height="3" rx="1.5" fill="#e5534b"/>
+      <text x="80" y="90" fill="#8b949e" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="15" letter-spacing="2">写代码 · 造工具 · 记录灵感</text>
+      <text x="2" y="124" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2">CODE / AI / CURIOSITY — EST. 2026</text>
+    </g>
+
+    <!-- Subtle vertical editorial mark on far right -->
+    <g transform="translate(1150, 128)" opacity="0.55">
+      <line x1="0" y1="0" x2="0" y2="122" stroke="#8b949e" stroke-width="0.8"/>
+      <rect x="-5" y="132" width="10" height="10" fill="#e5534b"/>
+    </g>
+
+    <!-- Seamless edge blending into GitHub Dark -->
+    <rect x="0" y="0" width="28" height="340" fill="url(#fadeEdgeL)"/>
+    <rect x="1172" y="0" width="28" height="340" fill="url(#fadeEdgeR)"/>
+    <rect x="0" y="308" width="1200" height="32" fill="url(#fadeEdgeB)"/>
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="14" stroke="#30363d" stroke-opacity="0.7" fill="none"/>
+  </g>
+</svg>
