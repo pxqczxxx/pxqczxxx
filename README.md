@@ -61,16 +61,9 @@ status: "quietly building · 持续学习中"
 
 ### ✦ 项目 · Projects
 
-> 正在整理并打磨第一批公开项目，敬请期待。
-> First batch of open-source projects is currently being polished — stay tuned.
-
-<!--
-等 memguard-rag 准备转为 Public 后，把下面这段取消注释就能直接展示：
-
-| 项目 | 简介 |
-| :--- | :--- |
-| **[memguard-rag](https://github.com/pxqczxxx/memguard-rag)** | 面向个人知识库的隐私分级与混合检索（BM25 + 向量 + Rerank）框架 |
--->
+| 项目 | 简介 | 状态 |
+| :--- | :--- | :---: |
+| **[memguard-rag](https://github.com/pxqczxxx/memguard-rag)** | 本地优先的个人知识库：四阶段混合检索（BM25 + 向量 + Rerank）、只读 MCP 服务与双层隐私护栏<br/><sub>Local-first layered KB with 4-stage hybrid retrieval, read-only MCP & dual-layer PII guardrails</sub> | [![CI](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml) |
 
 <div align="center">
 <picture>
