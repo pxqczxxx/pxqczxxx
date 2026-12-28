@@ -64,6 +64,7 @@ status: "quietly building · 持续学习中"
 | 项目 | 简介 | 状态 |
 | :--- | :--- | :---: |
 | **[memguard-rag](https://github.com/pxqczxxx/memguard-rag)** | 本地优先的个人知识库：四阶段混合检索（BM25 + 向量 + Rerank）、只读 MCP 服务与双层隐私护栏<br/><sub>Local-first layered KB with 4-stage hybrid retrieval, read-only MCP & dual-layer PII guardrails</sub> | [![CI](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml) |
+| **[creator-mcp-oss](https://github.com/pxqczxxx/creator-mcp-oss)** | 面向 B 站 / 抖音 / 小红书 / 微信视频号的四平台运营 MCP：并发 CDP 大视频直传与复核门禁<br/><sub>Multi-platform Chinese creator studio MCP with concurrent CDP upload & review-first gates</sub> | [![CI](https://github.com/pxqczxxx/creator-mcp-oss/actions/workflows/ci.yml/badge.svg)](https://github.com/pxqczxxx/creator-mcp-oss/actions/workflows/ci.yml) |
 
 <div align="center">
 <picture>
