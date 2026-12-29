@@ -9,7 +9,7 @@
 <br />
 
 <p>在折腾 <strong>AI Agent</strong>、<strong>本地检索增强（RAG）</strong> 和一些能帮自己偷懒的自动化小工具。</p>
-<p><sub>先跑通最小闭环，再慢慢打磨手感和审美。</sub></p>
+<p><sub>先跑通最小闭环，再慢慢打磨手感和审美。<br/><a href="https://pxqczxxx.github.io/">个人主页（全屏夜景与樱瓣鼠标拖尾）</a></sub></p>
 
 <br />
 
