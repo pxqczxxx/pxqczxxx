@@ -1,80 +1,51 @@
 <div align="center">
 
-<!-- Anime Editorial Hero Banner (auto-switches with GitHub Light/Dark theme) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="pxqczxxx anime header banner" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="pxqczxxx" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br />
 
-<!-- Animated Editorial Title Strip -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/title-light.svg" />
-  <img alt="pxqczxxx profile card" src="./assets/title-dark.svg" width="100%" />
-</picture>
+<p>在折腾 <strong>AI Agent</strong>、<strong>本地检索增强（RAG）</strong> 和一些能帮自己偷懒的自动化小工具。</p>
+<p><sub>先跑通最小闭环，再慢慢打磨手感和审美。</sub></p>
+
+<br />
+
+![MCP](https://img.shields.io/badge/MCP-0d1117?style=for-the-badge&logo=modelcontextprotocol&logoColor=ff7b72)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=79c0ff)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=7ae582)
+![SQLite](https://img.shields.io/badge/SQLite_FTS5-0d1117?style=for-the-badge&logo=sqlite&logoColor=00bbf9)
+![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=ffd166)
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=ff6b6b)
+![GitHub Actions](https://img.shields.io/badge/Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=c77dff)
 
 </div>
 
-### ✦ 关于我 · About
+<br />
 
-```yaml
-name: pxqczxxx
-focus:
-  - AI Agent & 本地检索增强（RAG）
-  - 自动化工作流 & 实用小工具
-  - 一边造轮子，一边把东西打磨得更好看
-style: "先跑通最小闭环，再抠细节与审美"
-status: "quietly building · 持续学习中"
-```
+<h3 align="center">近期开源</h3>
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
+<p align="center">
+  <a href="https://github.com/pxqczxxx/memguard-rag"><strong>memguard-rag</strong></a>&nbsp;&nbsp;
+  <a href="https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml"><img src="https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml/badge.svg" alt="memguard-rag CI" align="center" /></a><br/>
+  <sub>本地优先的个人知识库，四阶段混合检索（SQLite FTS5 + bge-m3 + Rerank）、只读 MCP 与双层隐私护栏</sub>
+</p>
 
-### ✦ 常用工具 · Stack
+<p align="center">
+  <a href="https://github.com/pxqczxxx/creator-mcp-oss"><strong>creator-mcp-oss</strong></a>&nbsp;&nbsp;
+  <a href="https://github.com/pxqczxxx/creator-mcp-oss/actions/workflows/ci.yml"><img src="https://github.com/pxqczxxx/creator-mcp-oss/actions/workflows/ci.yml/badge.svg" alt="creator-mcp-oss CI" align="center" /></a><br/>
+  <sub>面向 B 站、抖音、小红书、微信视频号的四平台运营 MCP，并发 CDP 大视频直传与复核门禁</sub>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/pxqczxxx/dsh-commander"><strong>dsh-commander</strong></a>&nbsp;&nbsp;
+  <a href="https://github.com/pxqczxxx/dsh-commander/actions/workflows/ci.yml"><img src="https://github.com/pxqczxxx/dsh-commander/actions/workflows/ci.yml/badge.svg" alt="dsh-commander CI" align="center" /></a><br/>
+  <sub>零依赖 Node.js Stdio MCP，让主控 Agent 多轮指挥、验收并打回返工本机 DeepSeek Harness</sub>
+</p>
 
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=ff7b72)
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=e5534b)
-![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=f0f6fc)
-![PowerShell](https://img.shields.io/badge/PowerShell-161b22?style=flat-square&logo=gnometerminal&logoColor=79c0ff)
-![HTML/CSS](https://img.shields.io/badge/HTML_%26_CSS-161b22?style=flat-square&logo=html5&logoColor=ff7b72)
-![Windows](https://img.shields.io/badge/Windows-161b22?style=flat-square&logo=windows&logoColor=79c0ff)
-
-</div>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
-
-### ✦ 项目 · Projects
-
-| 项目 | 简介 | 状态 |
-| :--- | :--- | :---: |
-| **[memguard-rag](https://github.com/pxqczxxx/memguard-rag)** | 本地优先的个人知识库：四阶段混合检索（BM25 + 向量 + Rerank）、只读 MCP 服务与双层隐私护栏<br/><sub>Local-first layered KB with 4-stage hybrid retrieval, read-only MCP & dual-layer PII guardrails</sub> | [![CI](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml) |
-| **[creator-mcp-oss](https://github.com/pxqczxxx/creator-mcp-oss)** | 面向 B 站 / 抖音 / 小红书 / 微信视频号的四平台运营 MCP：并发 CDP 大视频直传与复核门禁<br/><sub>Multi-platform Chinese creator studio MCP with concurrent CDP upload & review-first gates</sub> | [![CI](https://github.com/pxqczxxx/creator-mcp-oss/actions/workflows/ci.yml/badge.svg)](https://github.com/pxqczxxx/creator-mcp-oss/actions/workflows/ci.yml) |
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
-
-### ✦ 活跃轨迹 · Activity
+<br />
 
 <div align="center">
 
@@ -85,12 +56,8 @@ status: "quietly building · 持续学习中"
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/pxqczxxx/pxqczxxx/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-</div>
-
 <br />
 
-<div align="center">
-
-<sub>「保持好奇，慢慢造物。」 · Keep curious, keep building.</sub>
+<sub>保持好奇，慢慢造物。</sub>
 
 </div>

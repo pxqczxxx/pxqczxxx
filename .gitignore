@@ -1,3 +1,5 @@
-# Local preview files (never pushed to GitHub)
 _preview.html
-_preview.png
+_preview*.png
+_snake_preview/
+.DS_Store
+Thumbs.db
